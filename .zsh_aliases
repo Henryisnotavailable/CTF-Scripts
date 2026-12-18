@@ -1,4 +1,1 @@
-alias target='source ~/target.sh'
-export targetIP=127.0.0.1
-alias reverse='python3 /home/kali/turtler.py -i tun0 --interactive'
-alias turtler='python3 /home/kali/turtler.py'
+alias target='source ~/CTF-Scripts/target.sh';export targetIP=127.0.0.1;alias turtler='python3 /home/kali/CTF-Scripts/turtler.py'
